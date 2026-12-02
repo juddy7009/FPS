@@ -32,7 +32,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.79, y: 1.25, z: 4.6102}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 6572969992143073911}
   m_Father: {fileID: 0}
@@ -95,7 +95,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   target: {fileID: 0}
-  chaseRange: 8.74
+  chaseRange: 10
   turnSpeed: 5
 --- !u!95 &316846293148459240
 Animator:
@@ -106,7 +106,7 @@ Animator:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4931549696417973502}
   m_Enabled: 1
-  m_Avatar: {fileID: 0}
+  m_Avatar: {fileID: 9000000, guid: a221c549df67d084aaba9fc7ff32dedd, type: 3}
   m_Controller: {fileID: 9100000, guid: dbda5d00b7b772a42857888e2155118d, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
